@@ -49,8 +49,8 @@ flowchart TD
     G -- yes --> R["REVIEW<br/>find out, then score again"]
     G -- no --> OUT["Final priority"]
 
-    classDef step fill:#f6f8fa,stroke:#57606a,color:#24292f
-    classDef gate fill:#ffffff,stroke:#57606a,color:#24292f
+    classDef step fill:#1F4E79,stroke:#1F4E79,color:#ffffff
+    classDef gate fill:#ffffff,stroke:#1F4E79,color:#1F4E79
     classDef hot fill:#cf222e,stroke:#a40e26,color:#ffffff
     classDef warm fill:#bf8700,stroke:#9a6700,color:#ffffff
     classDef cold fill:#0969da,stroke:#0550ae,color:#ffffff
