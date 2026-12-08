@@ -1,0 +1,79 @@
+# Screening a portfolio company for a fractional GTM or ICP engagement,
+# for example one a VC partner suggests. Every value is an example.
+
+name = "Fractional GTM and ICP engagement"
+
+[priority]
+hot_min = 4
+warm_min = 2.5
+cold_min = 1
+risk_cap = "warm"
+
+[[must_have]]
+id = "M1"
+label = "B2B product with paying customers"
+field = "paying_customers"
+min = 3
+
+[[must_have]]
+id = "M2"
+label = "Founder can commit time every week"
+field = "founder_hours_per_week"
+min = 2
+
+[[must_have]]
+id = "M3"
+label = "Budget for paid work exists"
+field = "budget"
+is_true = true
+
+[[deal_breaker]]
+id = "D1"
+label = "Wants a lead generation agency, not strategy"
+field = "ask"
+in = ["lead generation", "outsourced sdr", "appointment setting"]
+
+[[deal_breaker]]
+id = "D2"
+label = "Equity only, no cash"
+field = "pay"
+equals = "equity only"
+
+[[nice_to_have]]
+id = "N1"
+label = "ICP is too wide (3 or more segments pitched)"
+field = "segments_pitched"
+min = 3
+weight = 1.5
+
+[[nice_to_have]]
+id = "N2"
+label = "Win rate under 20 percent or sales cycle over 6 months"
+field = "symptoms"
+contains_any = ["low win rate", "long cycle", "stalled pipeline"]
+
+[[nice_to_have]]
+id = "N3"
+label = "Introduced by the lead investor"
+field = "intro"
+equals = "lead investor"
+
+[[nice_to_have]]
+id = "N4"
+label = "Clear path to a permanent commercial seat"
+field = "path_to_role"
+is_true = true
+
+[[nice_to_have]]
+id = "N5"
+label = "Sector you know or want to learn"
+
+[[risk]]
+id = "R1"
+label = "Runway under 9 months"
+field = "runway_months"
+max = 8
+
+[[risk]]
+id = "R2"
+label = "Co-founders disagree on who the customer is"

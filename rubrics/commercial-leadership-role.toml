@@ -1,0 +1,126 @@
+# Senior commercial role at an early or growth stage B2B tech company.
+# Every value below is an example. Replace them with your own criteria.
+
+name = "Senior commercial role, B2B emerging tech"
+
+[priority]
+hot_min = 5      # nice to have points needed for hot
+warm_min = 3
+cold_min = 1     # below this the opportunity is skipped
+risk_cap = "cold"
+
+# Must haves: all required.
+
+[[must_have]]
+id = "M1"
+label = "Senior commercial seat (sales, GTM, revenue, partnerships)"
+field = "function"
+in = ["sales", "gtm", "revenue", "partnerships", "business development", "growth"]
+
+[[must_have]]
+id = "M2"
+label = "Leadership or senior individual seat, not junior"
+field = "seniority"
+in = ["c-level", "svp", "vp", "head", "director", "fractional"]
+
+[[must_have]]
+id = "M3"
+label = "Sells to businesses"
+field = "customer"
+in = ["enterprise", "mid market", "b2b"]
+
+[[must_have]]
+id = "M4"
+label = "Sector on the target list"
+field = "sector"
+in = ["ai", "robotics", "quantum", "climate", "energy", "web3", "data platforms", "infrastructure software"]
+
+[[must_have]]
+id = "M5"
+label = "Posting is live and recent (30 days or less)"
+field = "posted_days_ago"
+max = 30
+
+# Deal breakers: any one skips the opportunity.
+
+[[deal_breaker]]
+id = "D1"
+label = "Fluent language outside your set required"
+field = "required_languages"
+contains_any = ["french", "german", "spanish", "italian", "swedish", "norwegian", "danish", "finnish"]
+
+[[deal_breaker]]
+id = "D2"
+label = "Core of the role is a motion you do not want to own"
+field = "core_focus"
+in = ["plg", "self serve", "demand generation", "product marketing", "sales operations"]
+
+[[deal_breaker]]
+id = "D3"
+label = "Personal cash investment required"
+field = "cash_investment"
+is_true = true
+
+# Nice to haves: one point each unless weighted.
+
+[[nice_to_have]]
+id = "N1"
+label = "Location works (remote region or accepted city)"
+field = "location"
+in = ["remote europe", "london", "amsterdam", "brussels"]
+
+[[nice_to_have]]
+id = "N2"
+label = "Early revenue, founder led sales, first senior commercial hire"
+field = "stage"
+in = ["seed", "series a", "series b"]
+
+[[nice_to_have]]
+id = "N3"
+label = "Buyers you know (technical, data, media, telco)"
+field = "buyer"
+in = ["cto", "engineering", "data", "infrastructure", "media", "telco"]
+
+[[nice_to_have]]
+id = "N4"
+label = "Mandate includes channel building or multi market launch"
+field = "mandate"
+contains_any = ["channel", "partners", "multi market", "international"]
+
+[[nice_to_have]]
+id = "N5"
+label = "Warm route in (investor or founder you can reach)"
+field = "route"
+equals = "warm"
+weight = 1.5     # warm routes convert far better than cold applications
+
+[[nice_to_have]]
+id = "N6"
+label = "Existing relationships in the customer base"
+# No field: a judgement call, answered per opportunity under "answers".
+
+[[nice_to_have]]
+id = "N7"
+label = "Owns a team or function, reports to CEO or board"
+field = "reports_to"
+in = ["ceo", "founder", "board"]
+
+# Risks: any hit caps priority at risk_cap.
+
+[[risk]]
+id = "R1"
+label = "Private equity owned"
+field = "ownership"
+equals = "pe"
+
+[[risk]]
+id = "R2"
+label = "Individual contributor seat with no team"
+field = "team_size"
+max = 0
+
+[[risk]]
+id = "R3"
+label = "Services led business"
+field = "business_model"
+equals = "services"

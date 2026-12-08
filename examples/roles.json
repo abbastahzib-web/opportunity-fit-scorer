@@ -1,0 +1,57 @@
+[
+  {
+    "name": "Kestrel Grid: VP Sales Europe",
+    "function": "sales", "seniority": "vp", "customer": "enterprise",
+    "sector": "energy", "posted_days_ago": 6,
+    "location": "Amsterdam", "stage": "Series A", "buyer": "infrastructure",
+    "mandate": ["multi market", "channel"], "route": "warm",
+    "reports_to": "CEO", "team_size": 4, "ownership": "vc",
+    "required_languages": ["english"], "core_focus": "enterprise sales",
+    "answers": {"N6": "no"}
+  },
+  {
+    "name": "Lumen Qubit Labs: Head of Partnerships",
+    "function": "partnerships", "seniority": "head", "customer": "enterprise",
+    "sector": "quantum", "posted_days_ago": 12,
+    "location": "London", "stage": "Series B", "buyer": "cto",
+    "mandate": ["partners"], "route": "cold",
+    "reports_to": "CRO", "team_size": 0, "ownership": "vc",
+    "required_languages": ["english"], "core_focus": "partnerships",
+    "answers": {"N6": "no"}
+  },
+  {
+    "name": "Harbor Ledger: Chief Revenue Officer",
+    "function": "revenue", "seniority": "c-level", "customer": "mid market",
+    "sector": "web3", "posted_days_ago": 3,
+    "location": "Remote Europe", "stage": "Series C", "buyer": "finance",
+    "mandate": ["international"], "route": "cold",
+    "reports_to": "board", "team_size": 25, "ownership": "pe",
+    "required_languages": ["english"], "core_focus": "enterprise sales"
+  },
+  {
+    "name": "Fennic Robotics: VP Growth",
+    "function": "growth", "seniority": "vp", "customer": "b2b",
+    "sector": "robotics", "posted_days_ago": 9,
+    "location": "Remote Europe", "stage": "Series A", "buyer": "engineering",
+    "route": "warm", "reports_to": "CEO", "team_size": 6,
+    "required_languages": ["english"], "core_focus": "plg"
+  },
+  {
+    "name": "Ostrava Data Co: Account Executive",
+    "function": "sales", "seniority": "mid", "customer": "enterprise",
+    "sector": "data platforms", "posted_days_ago": 2, "location": "Brussels"
+  },
+  {
+    "name": "Tidewater AI: GM Benelux",
+    "function": "sales", "seniority": "head", "customer": "enterprise",
+    "sector": "ai", "location": "Amsterdam", "stage": "Series A",
+    "buyer": "data", "route": "warm", "reports_to": "CEO", "team_size": 3,
+    "required_languages": ["english"], "core_focus": "enterprise sales"
+  },
+  {
+    "name": "Pallas Compute: Director Strategic Sales",
+    "function": "sales", "seniority": "director", "customer": "enterprise",
+    "sector": "infrastructure software", "posted_days_ago": 41,
+    "location": "Paris", "required_languages": ["english", "french"]
+  }
+]
