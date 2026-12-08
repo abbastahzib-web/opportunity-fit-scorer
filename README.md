@@ -29,6 +29,42 @@ qualification rubric a founder and a first sales hire can agree on.
 
 ## How scoring works
 
+```mermaid
+flowchart TD
+    A["Opportunity<br/>role, deal or engagement"] --> B{"Any deal breaker hit?"}
+    B -- yes --> S["SKIP"]
+    B -- no --> C{"Every must have met?"}
+    C -- "one fails" --> S
+    C -- "all met or unknown" --> D["Score nice to haves<br/>add the weight of each one met"]
+    D --> E{"Points scored"}
+    E -- "below cold_min" --> S
+    E -- "cold_min up to warm_min" --> CO["COLD"]
+    E -- "warm_min up to hot_min" --> W["WARM"]
+    E -- "hot_min or more" --> H["HOT"]
+    H --> F{"Any risk hit?"}
+    W --> F
+    CO --> F
+    F -- "yes: cap at cold" --> G{"Any must have unanswered?"}
+    F -- no --> G
+    G -- yes --> R["REVIEW<br/>find out, then score again"]
+    G -- no --> OUT["Final priority"]
+
+    classDef step fill:#f6f8fa,stroke:#57606a,color:#24292f
+    classDef gate fill:#ffffff,stroke:#57606a,color:#24292f
+    classDef hot fill:#cf222e,stroke:#a40e26,color:#ffffff
+    classDef warm fill:#bf8700,stroke:#9a6700,color:#ffffff
+    classDef cold fill:#0969da,stroke:#0550ae,color:#ffffff
+    classDef review fill:#8250df,stroke:#6639ba,color:#ffffff
+    classDef skip fill:#6e7781,stroke:#57606a,color:#ffffff
+    class A,D,OUT step
+    class B,C,E,F,G gate
+    class H hot
+    class W warm
+    class CO cold
+    class R review
+    class S skip
+```
+
 | Criterion | Effect |
 |---|---|
 | Must have | Every one must pass. One fail means skip. One unanswered means review. |
