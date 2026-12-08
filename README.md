@@ -1,4 +1,4 @@
-# Opportunity fit scorer
+<img src="assets/header.svg" alt="Opportunity Fit Scorer" width="100%">
 
 A small tool for deciding where to spend your time. You write down what an
 opportunity must have, what would make it better, what rules it out and what
